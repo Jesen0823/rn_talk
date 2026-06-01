@@ -1,0 +1,9 @@
+在react-navigation中有常用的导航器有以下7种:
+createStackNavigator:类似于普通的Navigator，屏幕上方导航栏;
+createTabNavigator: createTabNavigator已弃用，使用createBottomTabNavigator和/或
+createMaterialTopTabNavigator替代;
+createBottomTabNavigator:相当于iOS里面的TabBarController，屏幕下方的标签栏;
+createMaterialTopTabNavigator:屏幕顶部的材料设计主题标签栏;
+createDrawerNavigator:抽屉效果，侧边滑出;
+createSwitchNavigator: SwitchNavigator的用途是一次只显示一个页面。
+

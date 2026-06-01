@@ -95,3 +95,22 @@ To learn more about React Native, take a look at the following resources:
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+
+src/
+├── components/              # UI 组件演示
+├── hoc/                     # HOC 高阶组件
+│   ├── withLoading/        # 加载状态
+│   ├── withAuth/          # 权限验证
+│   ├── withLogger/        # 日志记录
+│   ├── withErrorBoundary/ # 错误边界
+│   └── index.ts
+├── hooks/                   # Hooks 案例
+│   ├── basic_hooks/        # 基础 Hooks
+│   ├── advanced_hooks/      # 进阶 Hooks
+│   ├── use_callback/        # useCallback 专题
+│   ├── use_memo/            # useMemo 专题
+│   ├── custom_hooks/        # 自定义 Hooks
+│   └── index.ts
+├── memo/                    # React.memo 优化
+├── ref/                     # Ref 与 DOM
+└── native/                  # 原生交互

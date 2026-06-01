@@ -15,9 +15,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-               BuildableName = "study_demo.app"
-               BlueprintName = "study_demo"
-               ReferencedContainer = "container:study_demo.xcodeproj">
+               BuildableName = "rn_talk.app"
+               BlueprintName = "rn_talk"
+               ReferencedContainer = "container:rn_talk.xcodeproj">
             </BuildableReference>
          </BuildActionEntry>
       </BuildActionEntries>
@@ -33,9 +33,9 @@
             <BuildableReference
                BuildableIdentifier = "primary"
                BlueprintIdentifier = "00E356ED1AD99517003FC87E"
-               BuildableName = "study_demoTests.xctest"
-               BlueprintName = "study_demoTests"
-               ReferencedContainer = "container:study_demo.xcodeproj">
+               BuildableName = "rn_talkTests.xctest"
+               BlueprintName = "rn_talkTests"
+               ReferencedContainer = "container:rn_talk.xcodeproj">
             </BuildableReference>
          </TestableReference>
       </Testables>
@@ -55,9 +55,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "study_demo.app"
-            BlueprintName = "study_demo"
-            ReferencedContainer = "container:study_demo.xcodeproj">
+            BuildableName = "rn_talk.app"
+            BlueprintName = "rn_talk"
+            ReferencedContainer = "container:rn_talk.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </LaunchAction>
@@ -72,9 +72,9 @@
          <BuildableReference
             BuildableIdentifier = "primary"
             BlueprintIdentifier = "13B07F861A680F5B00A75B9A"
-            BuildableName = "study_demo.app"
-            BlueprintName = "study_demo"
-            ReferencedContainer = "container:study_demo.xcodeproj">
+            BuildableName = "rn_talk.app"
+            BlueprintName = "rn_talk"
+            ReferencedContainer = "container:rn_talk.xcodeproj">
          </BuildableReference>
       </BuildableProductRunnable>
    </ProfileAction>

@@ -1,4 +1,4 @@
-package com.study_demo
+package com.rn_talk
 
 import android.app.Application
 import com.facebook.react.PackageList
@@ -11,6 +11,8 @@ import com.facebook.react.defaults.DefaultReactHost.getDefaultReactHost
 import com.facebook.react.defaults.DefaultReactNativeHost
 import com.facebook.react.soloader.OpenSourceMergedSoMapping
 import com.facebook.soloader.SoLoader
+import com.rn_talk.rn.DemoPackage
+import com.oblador.vectoricons.VectorIconsPackage
 
 class MainApplication : Application(), ReactApplication {
 
@@ -20,6 +22,8 @@ class MainApplication : Application(), ReactApplication {
             PackageList(this).packages.apply {
               // Packages that cannot be autolinked yet can be added manually here, for example:
               // add(MyReactNativePackage())
+                // 注册原生模块
+                add(DemoPackage())
             }
 
         override fun getJSMainModuleName(): String = "index"

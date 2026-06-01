@@ -24,7 +24,7 @@ class AppDelegate: UIResponder, UIApplicationDelegate {
     window = UIWindow(frame: UIScreen.main.bounds)
 
     factory.startReactNative(
-      withModuleName: "study_demo",
+      withModuleName: "rn_talk",
       in: window,
       launchOptions: launchOptions
     )

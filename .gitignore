@@ -1,6 +1,22 @@
 # OSX
 #
 .DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
 
 # Xcode
 #
@@ -21,6 +37,10 @@ DerivedData
 *.ipa
 *.xcuserstate
 **/.xcode.env.local
+*.xcworkspace
+!*.xcworkspace/contents.xcworkspacedata
+*.xcuserdatad
+!default.xcuserdatad
 
 # Android/IntelliJ
 #
@@ -34,12 +54,19 @@ local.properties
 *.keystore
 !debug.keystore
 .kotlin/
+*.apk
+*.aab
+*.so
 
 # node.js
 #
 node_modules/
 npm-debug.log
 yarn-error.log
+yarn.lock
+package-lock.json
+pnpm-lock.yaml
+shrinkwrap.json
 
 # fastlane
 #
@@ -55,16 +82,22 @@ yarn-error.log
 
 # Bundle artifact
 *.jsbundle
+*.bundle
+*.dev.bundle
+*.prod.bundle
 
 # Ruby / CocoaPods
 **/Pods/
 /vendor/bundle/
+*.gem
 
 # Temporary files created by Metro to check the health of the file watcher
 .metro-health-check*
 
 # testing
 /coverage
+.nyc_output/
+*.lcov
 
 # Yarn
 .yarn/*
@@ -73,3 +106,84 @@ yarn-error.log
 !.yarn/releases
 !.yarn/sdks
 !.yarn/versions
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# Editor directories and files
+.vscode/
+.atom/
+.sublime-project
+.sublime-workspace
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# React Native specific
+#
+# Metro bundler cache
+.metro-cache/
+.cache/
+
+# Native modules
+*.podspec.lock
+ios/Pods/
+ios/Podfile.lock
+android/app/src/main/assets/index.android.bundle
+android/app/src/main/assets/index.android.bundle.meta
+
+# Build outputs
+*.app
+*.ipa
+*.apk
+*.aab
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Misc
+.rn-cli.config.js
+.babelrc
+.eslintrc.js
+.prettierrc.js
+.stylelintrc.js
+.codeclimate.yml
+.travis.yml
+.gitlab-ci.yml
+circle.yml
+
+# TypeScript
+*.tsbuildinfo
+*.d.ts
+!src/@types/*.d.ts
+
+# EAS Build
+eas.json
+.eas/
+
+# Expo
+.expo/
+dist/
+web-build/
+
+# React Native Debugger
+.react-native-debugger-config
+
+# Storybook
+storybook-native/
+.storybook/
+
+# Jest
+coverage/
+jest*.config.js
